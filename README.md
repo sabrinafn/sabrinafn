@@ -1,28 +1,31 @@
 
 <h1 align="center">Hi there 👋 I'm Sabrina</h1>
 
-[![imggifgirl.gif](https://i.postimg.cc/MT7JRXtt/imggifgirl.gif)](https://postimg.cc/JDzFCrfB)
+<p align="center">
+  <a href="https://postimg.cc/JDzFCrfB">
+    <img src="https://i.postimg.cc/MT7JRXtt/imggifgirl.gif" />
+  </a>
+</p>
 
 
 <h3 align="center">I'm a student at 42 São Paulo and learning programming.</h3>
 
 <p>
-- Currently, I'm learning <strong>Typescript, Python, and Docker</strong>
+- Currently, I'm learning <strong>Python, Java, Web development</strong>
 </p>
 
 <h3>Some projects I worked on:</h3>
 <ul>
-  <li><strong>So Long</strong>: A 2D game with a banana cat collecting items and finding the exit using MiniLibX for graphics and input.</li>
   <li><strong>Philosophers</strong>: Dining Philosophers problem implemented with threads and mutexes for concurrency practice.</li>
-  <li><strong>Minishell</strong>: Simple Unix shell in C handling commands, pipes, redirections, and environment variables.</li>
   <li><strong>Cub3D</strong>: First-person view game using raycasting inspired by Wolfenstein 3D, with textures, math, and keyboard controls.</li>
+  <li><strong>Inception</strong>: Containerization, multi-service deployment with databases and a web server.</li>
+  <li><strong>Transcendence</strong>: A website with real-time multiplayer ping-pong game and user profile</li>
 </ul>
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sabrina%20Fenascimento-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabrina-fenascimento)
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sabrinafn&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" width="300" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabrinafn&theme=radical" alt="Streak Stats" width="420" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabrinafn&theme=radical" alt="Streak Stats"/>
 </p>
 
 
