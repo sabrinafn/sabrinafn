@@ -11,7 +11,7 @@
 <h3 align="center">I'm a student at 42 São Paulo and learning programming.</h3>
 
 <p>
-- Currently, I'm learning <strong>Python, Java, Web development</strong>
+- Currently, I'm learning <strong>Python, Java, AWS</strong>
 </p>
 
 <h3>Some projects I worked on:</h3>
@@ -25,7 +25,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sabrina%20Fenascimento-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabrina-fenascimento)
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabrinafn&theme=radical" alt="Streak Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=sabrinafn&hide_progress=true&langs_count=12&hide_values=true&theme=neon"/>
 </p>
 
 
